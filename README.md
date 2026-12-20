@@ -131,9 +131,10 @@ Apabila menggunakan aplikasi berbasis kode:
 | No. | Nama | NIM |
 |---|---|---|
 | 1 | Lathifah Ufaira | 24343095 |
-| 2 | [Nama Anggota 2] | [NIM] |
-| 3 | [Nama Anggota 3] | [NIM] |
-| 4 | [Nama Anggota 4] | [NIM] |
+| 2 | Hafith Mujahid Nabil | 24343093 |
+| 3 | Syadza Hidayatul Fajriyah  | 24343126 |
+| 4 | Muhammad Vicky Amanullah  | 24343119 |
+| 5 | Muhammad Athif Al-Fathan  | 24343097 |
 
 ## 10. Kontributor
 
