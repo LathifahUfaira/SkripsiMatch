@@ -1,6 +1,5 @@
 # SkripsiMatch
 
-# SkripsiMatch
 ### Sistem Rekomendasi Topik Skripsi Mahasiswa Informatika
 
 ## 1. Deskripsi Sistem
