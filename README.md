@@ -87,15 +87,12 @@ SkripsiMatch/
 │   ├── BPMN_As-Is.png
 │   ├── BPMN_To-Be.png
 │   ├── User_Persona.png
-│   ├── Use_Case_Diagram.png
-│   ├── Activity_Diagram.png
-│   ├── Sequence_Diagram.png
-│   ├── Class_Diagram.png
-│   ├── ERD.png
-│   ├── C4_System_Context.png
-│   ├── C4_Container.png
-│   ├── C4_Component.png
-│   └── Diagram_Arsitektur_Sistem.png
+│   ├── Use_Case.png
+│   ├── Activity_and_Class_Diagram.png
+│   ├── APLA_Kelompok_1_SkripsiMatch-Sequence Diagram.pdf
+│   ├── APLA_Kelompok_1_SkripsiMatch-ADR.pdf
+│   ├── APLA_Kelompok_1_SkripsiMatch-C4_Model.pdf
+│   ├── APLA_Kelompok_1_SkripsiMatch-ERD.pdf
 │
 ├── Dokumen/
 │   ├── SRS_SkripsiMatch.pdf
@@ -104,8 +101,7 @@ SkripsiMatch/
 │   └── Laporan_Final_UTS.pdf
 │
 ├── README.md
-└── Source_Code/
-    └── (Kode program jika tersedia)
+
 ```
 
 ## 8. Cara Menjalankan atau Membuka Sistem
